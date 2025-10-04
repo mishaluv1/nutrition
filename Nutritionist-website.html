@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <title>Nutrition & Dietetics — Naha Mehrin</title>
+  <link rel="icon" type="image/png" href="Screenshot 2025-10-01 143042.ico" style="border-radius: 50%;">
+
+  <link rel="stylesheet" href="Nutritionist-website.css">
+  <meta name="description" content="Personal nutritionist & dietitian — personalised meal plans, consultations, healthy recipes." />
+  <style>
+    :root{
+      --accent:#2b9348; /* fresh green */
+      --accent-2:#117a65; /* deep teal */
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f7faf7;
+      --radius:14px;
+      --max:1100px;
+      --shadow: 0 6px 18px rgba(17,23,33,0.08);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.45}
+    .container{max-width:var(--max);margin:40px auto;padding:0 20px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:58px;height:58px;border-radius:12px;background:linear-gradient(180deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;margin-top:28px;align-items:center}
+    .hero-card{background:linear-gradient(180deg,white, #fbfffb);padding:28px;border-radius:18px;box-shadow:var(--shadow)}
+    h1{font-size:32px;margin:0 0 10px}
+    p.lead{color:var(--muted);margin:10px 0 18px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:white;padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn.outline{background:transparent;color:var(--accent-2);border:2px solid var(--accent-2)}
+
+    .profile{display:flex;gap:16px;align-items:center}
+    .avatar{width:84px;height:84px;border-radius:16px;overflow:hidden;flex:0 0 84px;background:#e7f7ee;display:flex;align-items:center;justify-content:center;color:var(--accent-2);font-weight:700}
+    .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
+
+    section{margin-top:40px}
+    .services-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{padding:18px;border-radius:12px;background:white;box-shadow:var(--shadow)}
+
+    .two-col{display:grid;grid-template-columns:1fr 420px;gap:20px}
+    .testimonial{background:linear-gradient(180deg,#ffffff,#fbfbff);padding:18px;border-radius:12px}
+
+    footer{margin:60px 0 40px;color:var(--muted);text-align:center}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero, .two-col{grid-template-columns:1fr}
+      .card-grid{grid-template-columns:repeat(2,1fr)}
+      .services-list{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      header{flex-direction:column;align-items:flex-start}
+      nav a{margin-left:10px;font-size:14px}
+      .card-grid{grid-template-columns:1fr}
+      .services-list{grid-template-columns:1fr}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#ecfdf3;color:var(--accent-2);font-weight:700}
+    input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid #e6eef0}
+    label{display:block;margin-bottom:6px;font-weight:700}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">
+<div class="avatar">
+  <img 
+    src="Screenshot 2025-10-01 143042.ico" 
+    loading="lazy"
+  >
+</div>
+</div>
+        <div>
+          <div style="font-weight:800">Naha Mehrin</div>
+          <div class="muted" style="font-size:13px"> Dietitian • Nutrition & Wellness</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="hero-card">
+          <span class="pill">Personalised Plans</span>
+          <h1>Evidence-based nutrition. Real results.</h1>
+          <p class="lead">I help busy people, families and athletes build simple, sustainable eating habits that support long-term health — without boring meals or restrictive rules.I help people achive there life-style goals </p>
+          <div class="profile">
+  <div class="avatar">
+  <img 
+    src="Screenshot 2025-10-01 143042.ico" 
+    loading="lazy"
+  >
+</div>         <div>
+              <div style="font-weight:800">Naha Mehrin</div>
+              <div class="muted" style="font-size:13px">M.Sc. Nutrition and Dietitian • Certified Oncology and Lifestyle Managment</div>
+            </div>
+          </div>
+
+          <div class="card-grid">
+            <div class="card">
+              <strong>1:1 Consultations</strong>
+              <div class="muted" style="font-size:13px;margin-top:8px">In-person & online sessions with follow-up meal plans.</div>
+            </div>
+            <div class="card">
+              <strong>Meal Plans & Recipes</strong>
+              <div class="muted" style="font-size:13px;margin-top:8px">Balanced, tasty recipes tailored to your goals.</div>
+            </div>
+            <div class="card">
+              <strong>Corporate Workshops</strong>
+              <div class="muted" style="font-size:13px;margin-top:8px">Wellness talks and practical nutrition sessions for teams.</div>
+            </div>
+          </div>
+
+          <div style="margin-top:18px" class="cta">
+            <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book Consultation</button>
+            <button class="btn outline" onclick="document.getElementById('blog').scrollIntoView({behavior:'smooth'})">Read Articles</button>
+          </div>
+        </div>
+
+        <aside>
+          <div class="testimonial card">
+            <strong>Client Success</strong>
+            <p class="muted" style="margin-top:8px">"I lost 10 kg in 5 months without feeling deprived. Meal plans were easy and tasty." — Mishal.</p>
+            <p class="muted" style="margin-top:8px">"IGained 4kg in 2 weeks." — Shada.</p>
+            <hr style="border:none;height:1px;background:#eef3ee;margin:12px 0">
+            <div style="font-size:13px" class="muted">Special Offer: New clients get 15% off first package. Limited slots.</div>
+          </div>
+
+          <div style="margin-top:14px" class="card">
+            <strong>Quick Contact</strong>
+            <p class="muted" style="font-size:14px;margin-top:8px">Phone: +91 96331 39970<br>Email: nahamehrin123@gmail.com <br>insta: @_nutriqo</p>
+          </div>
+        </aside>
+      </div>
+
+      <section id="services">
+        <h2>Services</h2>
+        <p class="muted">Tailored programs for different needs — all backed by science.</p>
+        <div class="services-list">
+          <div class="service">
+            <h3>Weight Management</h3>
+            <p class="muted">Sustainable plans for healthy weight loss or gain, habit-focused coaching.</p>
+          </div>
+          <div class="service">
+            <h3>Diabetes Care</h3>
+            <p class="muted">Practical carbohydrate guidance and meal timing for better control.</p>
+          </div>
+          <div class="service">
+            <h3>Sports Nutrition</h3>
+            <p class="muted">Performance-focused fueling and recovery strategies for athletes.</p>
+          </div>
+          <div class="service">
+            <h3>Family & Child Nutrition</h3>
+            <p class="muted">Healthy eating for kids, picky eater strategies, and family meal plans.</p>
+          </div>
+          <div class="service">
+            <h3>Clinical Nutrition</h3>
+            <p class="muted">Dietary support for gut health, PCOS, thyroid, and metabolic conditions.</p>
+          </div>
+          <div class="service">
+            <h3>Workshops & Corporate</h3>
+            <p class="muted">Interactive sessions, lunch-and-learn events, and wellness days.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About</h2>
+        <div class="two-col">
+          <div class="card">
+            <h3>Meet Naha Mehrin</h3>
+            <p class="muted">Hi! I’m <b>Naha Mehrin</b> , a Nutritionist & Dietitian, passionate about helping people build a healthy relationship with food.I believe nutrition isn’t about restrictions — it’s about balance, nourishment, and long-term habits.
+Through personalized consultations, I help you make practical changes that fit into your lifestyle, so you can feel your best from the inside out.
+</p>
+            <ul style="margin-top:12px;color:var(--muted);font-size:14px">
+                              <li>Member of <mark>Indian Dietetic Association (IDA)</mark></li>
+
+              <li>M.Sc. Nutrition and Dietitian — Yenepoya University</li>
+              <li>Special interests: Diabetes, Gut Health, Women's Health</li>
+            </ul>
+          </div>
+
+          <aside class="card">
+            <h3>How it works</h3>
+            <ol class="muted">
+              <li>Book an initial 1:1 consult (60 min) — assessment & goals</li>
+              <li>Receive a personalised meal plan + recipes</li>
+              <li>Follow-up sessions to track progress & adjust</li>
+            </ol>
+            <div style="margin-top:12px">
+              <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Start Now</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="blog">
+        <h2>Latest Articles</h2>
+        <div class="card-grid">
+          <div class="card">
+            <strong>5 Easy High-Protein Breakfasts</strong>
+            <div class="muted" style="margin-top:8px">Simple, quick breakfasts to keep you full until lunch — with recipes and shopping tips.</div>
+          </div>
+          <div class="card">
+            <strong>Debunking 6 Common Diet Myths</strong>
+            <div class="muted" style="margin-top:8px">Evidence-based explanations to help you pick what actually works.</div>
+          </div>
+          <div class="card">
+            <strong>Meal Prep for Busy Families</strong>
+            <div class="muted" style="margin-top:8px">Time-saving strategies and a 3-day plan you can reuse every week.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact & Bookings</h2>
+        <div class="two-col">
+          <div class="card">
+            <form id="contactForm" action="https://formspree.io/f/xnngzakv" method="POST">
+  <div class="grid-2">
+    <div>
+      <label for="name">Full name</label>
+      <input id="name" name="name" required />
+    </div>
+    <div>
+  <label for="phone">Phone</label>
+  <input
+    id="phone"
+    name="phone"
+    type="tel"
+    placeholder="Enter 10-digit phone number"
+    pattern="[0-9]{10}"
+    title="Please enter a valid 10-digit phone number"
+    required
+  />
+</div>
+
+  </div>
+
+  <div style="margin-top:12px">
+    <label for="email">Email</label>
+<input
+  type="email"
+  id="email"
+  name="email"
+  placeholder="you@example.com"
+  required
+>
+  </div>
+
+  <div style="margin-top:12px">
+    <label for="service">Service interested in</label>
+    <select id="service" name="service">
+      <option>1:1 Consultation</option>
+      <option>Meal Plan</option>
+      <option>Workshop</option>
+      <option>Other</option>
+    </select>
+  </div>
+
+  <div style="margin-top:12px">
+    <label for="message">Tell me briefly about your goals</label>
+    <textarea id="message" name="message" rows="4"></textarea>
+  </div>
+
+  <button class="btn" type="submit">Send Message</button>
+  <div id="formStatus" style="margin-top:12px;color:var(--muted);font-size:14px"></div>
+</form>
+
+<script>
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('formStatus');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    status.textContent = 'Sending message...';
+
+    const data = new FormData(form);
+    const response = await fetch(form.action, {
+      method: form.method,
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (response.ok) {
+      status.textContent = '✅ Message sent successfully!';
+      form.reset(); // 🔁 Auto-reset all fields
+    } else {
+      status.textContent = '❌ There was a problem sending your message.';
+    }
+  });
+</script>
+
+          </div>
+
+          <aside class="card">
+            <div class="slider">
+  <div class="slides">
+    <img src="plant-based-bowl.webp" alt="Healthy meal">
+    <img src="iStock-1131794876.t5d482e40.m800.xtDADj9SvTVFjzuNeGuNUUGY4tm5d6UGU5tkKM0s3iPk.jpg" alt="Consultation">
+    <img src="OIP (2).webp" alt="Nutrition session">
+  </div>
+</div>
+
+            <!-- <h4>Office</h4>
+            <p class="muted">123 Wellness Lane, Your City, PIN</p>
+            <h4 style="margin-top:12px">Hours</h4>
+            <p class="muted">Mon — Fri: 9:00 AM — 6:00 PM<br>Sat: 10:00 AM — 2:00 PM</p>
+            <div style="margin-top:12px">
+              <!-- Replace the src with your Google Maps embed link -->
+              <!-- <iframe title="map" src="https://maps.google.com/maps?q=Your%20City&t=&z=13&ie=UTF8&iwloc=&output=embed" style="width:100%;height:160px;border:0;border-radius:10px"></iframe>
+            </div>  -->
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Naha Mehrin —  Dietitian.</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function resetForm(){
+      document.getElementById('contactForm').reset();
+      document.getElementById('formStatus').textContent = '';
+    }
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const status = document.getElementById('formStatus');
+      status.textContent = 'Sending message...';
+
+      // Example: send data to a serverless endpoint or email service
+      // For demo, we'll simulate a short delay then show success.
+      setTimeout(()=>{
+        status.textContent = 'Thank you! Your message has been received. We will contact you within 24–48 hours.';
+        document.getElementById('contactForm').reset();
+      },900);
+
+      return false;
+    }
+  </script>
+</body>
+</html>

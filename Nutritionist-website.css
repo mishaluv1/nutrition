@@ -1,0 +1,53 @@
+.avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 16px; /* or 50% for circle */
+  overflow: hidden;
+  flex: 0 0 84px;
+  box-shadow: var(--shadow);
+  background: #e7f7ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* maintains aspect ratio, no stretch */
+  image-rendering: auto; /* browser handles best quality */
+}
+.slider {
+  position: relative;
+  width: 100%;
+  height: 450px ;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.slides {
+  display: flex;
+  width: 160%; /* 3 images */
+  animation: slide 10s infinite;
+}
+
+.slides img {
+  width: 100%;
+  object-fit: cover;
+}
+.logo {
+  width: 80px;          /* adjust size */
+  height: 80px;         /* same as width for perfect circle */
+  border-radius: 50%;   /* makes it circular */
+  object-fit: cover;    /* keeps image centered and not stretched */
+  border: 2px solid #ddd; /* optional border */
+}
+
+
+@keyframes slide {
+  0% { transform: translateX(0%); }
+  33% { transform: translateX(-100%); }
+  66% { transform: translateX(-200%); }
+  100% { transform: translateX(0%); }
+}
