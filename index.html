@@ -70,6 +70,16 @@
     input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid #e6eef0}
     label{display:block;margin-bottom:6px;font-weight:700}
     .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ig-text{
+  text-decoration: none;   /* remove underline */
+  color: inherit;         /* same color as normal text */
+  font-weight: normal;    /* no bold */
+  cursor: pointer;        /* click pointer */
+}
+.ig-text:hover{
+  text-decoration: underline; /* underline only when hover (optional) */
+}
+
   </style>
 </head>
 <body>
@@ -92,7 +102,7 @@
       <nav>
         <a href="#services">Services</a>
         <a href="#about">About</a>
-        <a href="#blog">Blog</a>
+        <!-- <a href="#blog">Blog</a> -->
         <a href="#contact">Contact</a>
       </nav>
     </header>
@@ -132,14 +142,14 @@
 
           <div style="margin-top:18px" class="cta">
             <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Book Consultation</button>
-            <button class="btn outline" onclick="document.getElementById('blog').scrollIntoView({behavior:'smooth'})">Read Articles</button>
+            <!-- <button class="btn outline" onclick="document.getElementById('blog').scrollIntoView({behavior:'smooth'})">Read Articles</button> -->
           </div>
         </div>
 
         <aside>
           <div class="testimonial card">
             <strong>Client Success</strong>
-            <p class="muted" style="margin-top:8px">"I lost 10 kg in 5 months without feeling deprived. Meal plans were easy and tasty." — Mishal.</p>
+            <p class="muted" style="margin-top:8px">"I lost 5 kg in 2 months without feeling deprived. Meal plans were easy and tasty." — Hiba.</p>
             <p class="muted" style="margin-top:8px">"IGained 4kg in 2 weeks." — Shada.</p>
             <hr style="border:none;height:1px;background:#eef3ee;margin:12px 0">
             <div style="font-size:13px" class="muted">Special Offer: New clients get 15% off first package. Limited slots.</div>
@@ -147,7 +157,8 @@
 
           <div style="margin-top:14px" class="card">
             <strong>Quick Contact</strong>
-            <p class="muted" style="font-size:14px;margin-top:8px">Phone: +91 96331 39970<br>Email: nahamehrin123@gmail.com <br>insta: @_nutriqo</p>
+            <p class="muted" style="font-size:14px;margin-top:8px">Phone: +91 96331 39970<br>Email: nahamehrin123@gmail.com <br><a href="https://www.instagram.com/your_username_here/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;cursor:pointer;">
+insta: @naha_mehrin</a> </p>
           </div>
         </aside>
       </div>
@@ -192,7 +203,7 @@
 Through personalized consultations, I help you make practical changes that fit into your lifestyle, so you can feel your best from the inside out.
 </p>
             <ul style="margin-top:12px;color:var(--muted);font-size:14px">
-                              <li>Member of <mark>Indian Dietetic Association (IDA)</mark></li>
+                              <li>Certified in oncology nutrition and lifestyle management</li>
 
               <li>M.Sc. Nutrition and Dietitian — Yenepoya University</li>
               <li>Special interests: Diabetes, Gut Health, Women's Health</li>
@@ -213,7 +224,7 @@ Through personalized consultations, I help you make practical changes that fit i
         </div>
       </section>
 
-      <section id="blog">
+      <!-- <section id="blog">
         <h2>Latest Articles</h2>
         <div class="card-grid">
           <div class="card">
@@ -229,7 +240,7 @@ Through personalized consultations, I help you make practical changes that fit i
             <div class="muted" style="margin-top:8px">Time-saving strategies and a 3-day plan you can reuse every week.</div>
           </div>
         </div>
-      </section>
+      </section> -->
 
       <section id="contact">
         <h2>Contact & Bookings</h2>
