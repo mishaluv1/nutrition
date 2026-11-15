@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mishaluv1.github.io/nutrition-dietetics/sitemap.xml
+Sitemap: https://dietsolution-nahamehrin.vercel.app/sitemap.xml
