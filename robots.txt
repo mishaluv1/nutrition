@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mishaluv1.github.io/nutrition-dietetics/sitemap.xml
